@@ -1,0 +1,32 @@
+PARAFRASE AKADEMIS
+
+Paragraf Asli:
+Perkembangan teknologi informasi dan komunikasi telah membawa perubahan signifikan dalam dunia bisnis, khususnya pada sektor pemasaran digital dan e-commerce. Transformasi digital tidak hanya terjadi pada perusahaan besar, tetapi juga merambah ke tingkat usaha mikro, kecil, dan menengah (UMKM). Menurut Deepthi (2023), kemajuan e-commerce dan digital marketing secara global telah menciptakan peluang baru bagi pelaku usaha untuk memperluas jangkauan pasar, membangun merek, serta meningkatkan efisiensi operasional melalui pemanfaatan teknologi digital. Di Indonesia, tren pertumbuhan e-commerce semakin meningkat seiring dengan meningkatnya penetrasi internet dan perubahan perilaku konsumen yang kini lebih mengandalkan media digital dalam melakukan pembelian produk dan jasa.
+
+================================================================================
+
+HASIL PARAFRASE (Bahasa Formal dan Akademis):
+
+Evolusi teknologi informasi dan komunikasi telah menghadirkan transformasi fundamental dalam lanskap bisnis kontemporer, terutama pada domain pemasaran digital dan perdagangan elektronik. Fenomena digitalisasi ini tidak terbatas pada korporasi berskala besar semata, melainkan telah berpenetrasi hingga ke segmen usaha mikro, kecil, dan menengah (UMKM). Deepthi (2023) mengemukakan bahwa progresivitas e-commerce dan pemasaran digital pada tataran global telah membuka peluang strategis bagi para pelaku usaha dalam mengekspansi cakupan pasar, membangun ekuitas merek, serta mengoptimalkan efisiensi operasional melalui adopsi teknologi digital. Dalam konteks Indonesia, tren akselerasi pertumbuhan e-commerce menunjukkan peningkatan yang signifikan, seiring dengan meningkatnya tingkat penetrasi internet dan pergeseran pola perilaku konsumen yang cenderung mengadopsi platform digital sebagai medium utama dalam transaksi pembelian barang dan jasa.
+
+================================================================================
+
+CATATAN PERUBAHAN:
+1. "Perkembangan" → "Evolusi" (lebih akademis)
+2. "perubahan signifikan" → "transformasi fundamental" (lebih formal)
+3. "dunia bisnis" → "lanskap bisnis kontemporer" (lebih akademis)
+4. "sektor" → "domain" (variasi diksi akademis)
+5. "Transformasi digital tidak hanya terjadi" → "Fenomena digitalisasi ini tidak terbatas" (struktur lebih formal)
+6. "merambah" → "berpenetrasi" (diksi akademis)
+7. "kemajuan" → "progresivitas" (lebih akademis)
+8. "secara global" → "pada tataran global" (lebih formal)
+9. "menciptakan peluang baru" → "membuka peluang strategis" (lebih akademis)
+10. "memperluas jangkauan pasar" → "mengekspansi cakupan pasar" (diksi akademis)
+11. "membangun merek" → "membangun ekuitas merek" (terminologi akademis)
+12. "meningkatkan efisiensi operasional" → "mengoptimalkan efisiensi operasional" (lebih presisi)
+13. "pemanfaatan" → "adopsi" (terminologi akademis)
+14. "tren pertumbuhan e-commerce semakin meningkat" → "tren akselerasi pertumbuhan e-commerce menunjukkan peningkatan yang signifikan" (lebih formal dan terukur)
+15. "perubahan perilaku konsumen" → "pergeseran pola perilaku konsumen" (lebih akademis)
+16. "lebih mengandalkan" → "cenderung mengadopsi" (diksi akademis)
+17. "media digital" → "platform digital sebagai medium utama" (lebih spesifik dan akademis)
+18. "melakukan pembelian produk dan jasa" → "transaksi pembelian barang dan jasa" (lebih formal)
